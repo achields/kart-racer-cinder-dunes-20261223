@@ -1,0 +1,8 @@
+{
+  "screenshots": [
+    { "file": "1-race.jpg", "shows": "Cover: mid-race on lap 2, shield up, item crates, boost pad, standings, minimap and speedometer" },
+    { "file": "2-grid.jpg", "shows": "Eight karts on the starting grid under the countdown lights, chequered start line" },
+    { "file": "3-menu.jpg", "shows": "Menu over the desert circuit: kart colours, three difficulties, start button" },
+    { "file": "4-finish.jpg", "shows": "Cinder Cup podium with the top three karts and the full classification" }
+  ]
+}
